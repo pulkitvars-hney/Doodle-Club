@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Whiteboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <canvas id="board" width="800" height="600"></canvas>
+
+    <div class="toolbar">
+      <button id="penBtn" class="active">Pen</button>
+      <button id="eraserBtn">Eraser</button>
+      <input id="colorInput" type="color" value="#000000" aria-label="Color" />
+      <input id="sizeInput" type="range" min="2" max="40" value="6" aria-label="Brush size" />
+      <button id="undoBtn">Undo</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
