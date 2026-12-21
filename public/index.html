@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doodle Club</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/whiteboard.css">
+</head>
+<body>
+  <main>
+    <section class="home" id="home" aria-labelledby="title">
+      <div class="welcome">
+        <img class="mascot" src="assets/images/pencil.svg" alt="">
+        <h1 id="title">Doodle <span>Club</span></h1>
+        <form id="nameForm" novalidate>
+          <label for="playerName">Your name</label>
+          <input id="playerName" placeholder="Enter a nickname" maxlength="16" autocomplete="nickname" required aria-describedby="nameHint">
+          <p id="nameHint" aria-live="polite">Use 1–16 characters.</p>
+          <button class="start" type="submit">Practice drawing <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </section>
+    <section class="app" id="practice" aria-label="Practice drawing" hidden>
+      <header><button id="backBtn">← Home</button><strong id="displayName"></strong></header>
+      <canvas id="board" width="800" height="600"></canvas>
+
+      <div class="toolbar">
+        <button id="penBtn" class="active">Pen</button>
+        <button id="eraserBtn">Eraser</button>
+        <input id="colorInput" type="color" value="#000000" aria-label="Color" />
+        <input id="sizeInput" type="range" min="2" max="40" value="6" aria-label="Brush size" />
+        <button id="undoBtn">Undo</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/home.js" defer></script>
+  <script src="js/canvas.js" defer></script>
+</body>
+</html>

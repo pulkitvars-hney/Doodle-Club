@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: radial-gradient(#d9d4eb 1px, transparent 1.5px) 0 0 / 22px 22px #f4f2ff;
+  color: #232039;
+  font-family: system-ui, sans-serif;
+  overscroll-behavior: none;
+}
+
+[hidden] { display: none; }
+
+button { cursor: pointer; }
+button, input { font: inherit; }
+:focus-visible { outline: 3px solid #6340d9; outline-offset: 4px; }
+
+label, .start, #backBtn { font-weight: 750; }
+
+#playerName, .start, #backBtn {
+  border: 2px solid #232039;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.start, #backBtn { background: white; box-shadow: 0 3px #232039; }
+.start:active, #backBtn:active { transform: translateY(3px); box-shadow: none; }
