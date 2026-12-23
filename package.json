@@ -1,0 +1,25 @@
+{
+  "name": "multiplayer-drawing",
+  "version": "1.0.0",
+  "description": "Open `public/index.html` directly for local practice or run this from the repository root.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pulkitvars-hney/online-multiplayer-drawing-guesser.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pulkitvars-hney/online-multiplayer-drawing-guesser/issues"
+  },
+  "homepage": "https://github.com/pulkitvars-hney/online-multiplayer-drawing-guesser#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
